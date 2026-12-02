@@ -19,21 +19,21 @@ permissions and limitations under the License.
 
 
 <device schemaVersion="1.1" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xs:noNamespaceSchemaLocation="CMSIS-SVD.xsd" >
-	<name>AST1080</name>
+	<name>AST1080-CPTRA-SS</name>
 	<version>1.0</version>
-	<description>AST1080</description>
+	<description>AST1080-CPTRA-SS</description>
 	<addressUnitBits>8</addressUnitBits>
 	<width>32</width>
 	<size>32</size>
 	<resetValue>0x00000000</resetValue>
 	<resetMask>0xFFFFFFFF</resetMask>
 	<cpu>
-		<name>CM4</name>
-		<revision>r0p1</revision>
+		<name>other</name>
+		<revision>r0p0</revision>
 		<endian>little</endian>
 		<mpuPresent>true</mpuPresent>
-		<fpuPresent>true</fpuPresent>
-		<nvicPrioBits>4</nvicPrioBits>
+		<fpuPresent>false</fpuPresent>
+		<nvicPrioBits>0</nvicPrioBits>
 		<vendorSystickConfig>false</vendorSystickConfig>
 		<deviceNumInterrupts>256 </deviceNumInterrupts>
 	</cpu>
@@ -44,7 +44,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>spi</description>
 			<groupName>spi</groupName>
-			<baseAddress>0x74000000</baseAddress>
+			<baseAddress>0x34000000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -1325,7 +1325,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="spi">
 			<name>spi1</name>
 			<description>spi interface </description>
-			<baseAddress>0x74010000</baseAddress>
+			<baseAddress>0x34010000</baseAddress>
 			<interrupt>
 				<name>spi1</name>
 				<value>122</value>
@@ -1335,7 +1335,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="spi">
 			<name>spi2</name>
 			<description>spi interface </description>
-			<baseAddress>0x74020000</baseAddress>
+			<baseAddress>0x34020000</baseAddress>
 			<interrupt>
 				<name>spi2</name>
 				<value>123</value>
@@ -1347,7 +1347,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>i3c</description>
 			<groupName>i3c</groupName>
-			<baseAddress>0x74c20000</baseAddress>
+			<baseAddress>0x34c20000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -10230,7 +10230,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i3c">
 			<name>i3c1</name>
 			<description>i3c interface </description>
-			<baseAddress>0x74c21000</baseAddress>
+			<baseAddress>0x34c21000</baseAddress>
 			<interrupt>
 				<name>i3c1</name>
 				<value>97</value>
@@ -10240,7 +10240,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i3c">
 			<name>i3c2</name>
 			<description>i3c interface </description>
-			<baseAddress>0x74c22000</baseAddress>
+			<baseAddress>0x34c22000</baseAddress>
 			<interrupt>
 				<name>i3c2</name>
 				<value>98</value>
@@ -10250,7 +10250,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i3c">
 			<name>i3c3</name>
 			<description>i3c interface </description>
-			<baseAddress>0x74c23000</baseAddress>
+			<baseAddress>0x34c23000</baseAddress>
 			<interrupt>
 				<name>i3c3</name>
 				<value>99</value>
@@ -10260,7 +10260,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i3c">
 			<name>i3c4</name>
 			<description>i3c interface </description>
-			<baseAddress>0x74c24000</baseAddress>
+			<baseAddress>0x34c24000</baseAddress>
 			<interrupt>
 				<name>i3c4</name>
 				<value>100</value>
@@ -10270,7 +10270,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i3c">
 			<name>i3c5</name>
 			<description>i3c interface </description>
-			<baseAddress>0x74c25000</baseAddress>
+			<baseAddress>0x34c25000</baseAddress>
 			<interrupt>
 				<name>i3c5</name>
 				<value>101</value>
@@ -10280,7 +10280,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i3c">
 			<name>i3c6</name>
 			<description>i3c interface </description>
-			<baseAddress>0x74c26000</baseAddress>
+			<baseAddress>0x34c26000</baseAddress>
 			<interrupt>
 				<name>i3c6</name>
 				<value>102</value>
@@ -10290,7 +10290,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i3c">
 			<name>i3c7</name>
 			<description>i3c interface </description>
-			<baseAddress>0x74c27000</baseAddress>
+			<baseAddress>0x34c27000</baseAddress>
 			<interrupt>
 				<name>i3c7</name>
 				<value>103</value>
@@ -10302,7 +10302,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>gpio</description>
 			<groupName>gpio</groupName>
-			<baseAddress>0x74c0b000</baseAddress>
+			<baseAddress>0x34c0b000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -74813,7 +74813,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>sgpio</description>
 			<groupName>sgpio</groupName>
-			<baseAddress>0x74c0c000</baseAddress>
+			<baseAddress>0x34c0c000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -78869,7 +78869,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="sgpio">
 			<name>sgpio1</name>
 			<description>sgpio interface </description>
-			<baseAddress>0x74c0d000</baseAddress>
+			<baseAddress>0x34c0d000</baseAddress>
 			<interrupt>
 				<name>sgpio1</name>
 				<value>88</value>
@@ -78881,7 +78881,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>scu</description>
 			<groupName>scu</groupName>
-			<baseAddress>0x74c02000</baseAddress>
+			<baseAddress>0x34c02000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -126862,7 +126862,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>uart</description>
 			<groupName>uart</groupName>
-			<baseAddress>0x74c33000</baseAddress>
+			<baseAddress>0x34c33000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -127387,7 +127387,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="uart">
 			<name>uart1</name>
 			<description>uart interface </description>
-			<baseAddress>0x74c33100</baseAddress>
+			<baseAddress>0x34c33100</baseAddress>
 			<interrupt>
 				<name>uart1</name>
 				<value>136</value>
@@ -127397,7 +127397,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="uart">
 			<name>uart2</name>
 			<description>uart interface </description>
-			<baseAddress>0x74c33200</baseAddress>
+			<baseAddress>0x34c33200</baseAddress>
 			<interrupt>
 				<name>uart2</name>
 				<value>137</value>
@@ -127407,7 +127407,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="uart">
 			<name>uart3</name>
 			<description>uart interface </description>
-			<baseAddress>0x74c33300</baseAddress>
+			<baseAddress>0x34c33300</baseAddress>
 			<interrupt>
 				<name>uart3</name>
 				<value>138</value>
@@ -127417,7 +127417,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="uart">
 			<name>uart4</name>
 			<description>uart interface </description>
-			<baseAddress>0x74c33400</baseAddress>
+			<baseAddress>0x34c33400</baseAddress>
 			<interrupt>
 				<name>uart4</name>
 				<value>139</value>
@@ -127427,7 +127427,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="uart">
 			<name>uart5</name>
 			<description>uart interface </description>
-			<baseAddress>0x74c33c00</baseAddress>
+			<baseAddress>0x34c33c00</baseAddress>
 			<interrupt>
 				<name>uart5</name>
 				<value>147</value>
@@ -127439,7 +127439,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>uartdma</description>
 			<groupName>uartdma</groupName>
-			<baseAddress>0x74c12000</baseAddress>
+			<baseAddress>0x34c12000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -133934,7 +133934,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>i2cglobal</description>
 			<groupName>i2cglobal</groupName>
-			<baseAddress>0x74c0f000</baseAddress>
+			<baseAddress>0x34c0f000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -134168,7 +134168,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>i2c</description>
 			<groupName>i2c</groupName>
-			<baseAddress>0x74c0f100</baseAddress>
+			<baseAddress>0x34c0f100</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -135443,7 +135443,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c1</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0f200</baseAddress>
+			<baseAddress>0x34c0f200</baseAddress>
 			<interrupt>
 				<name>i2c1</name>
 				<value>65</value>
@@ -135453,7 +135453,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c2</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0f300</baseAddress>
+			<baseAddress>0x34c0f300</baseAddress>
 			<interrupt>
 				<name>i2c2</name>
 				<value>66</value>
@@ -135463,7 +135463,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c3</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0f400</baseAddress>
+			<baseAddress>0x34c0f400</baseAddress>
 			<interrupt>
 				<name>i2c3</name>
 				<value>67</value>
@@ -135473,7 +135473,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c4</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0f500</baseAddress>
+			<baseAddress>0x34c0f500</baseAddress>
 			<interrupt>
 				<name>i2c4</name>
 				<value>68</value>
@@ -135483,7 +135483,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c5</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0f600</baseAddress>
+			<baseAddress>0x34c0f600</baseAddress>
 			<interrupt>
 				<name>i2c5</name>
 				<value>69</value>
@@ -135493,7 +135493,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c6</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0f700</baseAddress>
+			<baseAddress>0x34c0f700</baseAddress>
 			<interrupt>
 				<name>i2c6</name>
 				<value>70</value>
@@ -135503,7 +135503,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c7</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0f800</baseAddress>
+			<baseAddress>0x34c0f800</baseAddress>
 			<interrupt>
 				<name>i2c7</name>
 				<value>71</value>
@@ -135513,7 +135513,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c8</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0f900</baseAddress>
+			<baseAddress>0x34c0f900</baseAddress>
 			<interrupt>
 				<name>i2c8</name>
 				<value>72</value>
@@ -135523,7 +135523,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c9</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0fa00</baseAddress>
+			<baseAddress>0x34c0fa00</baseAddress>
 			<interrupt>
 				<name>i2c9</name>
 				<value>73</value>
@@ -135533,7 +135533,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c10</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0fb00</baseAddress>
+			<baseAddress>0x34c0fb00</baseAddress>
 			<interrupt>
 				<name>i2c10</name>
 				<value>74</value>
@@ -135543,7 +135543,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c11</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0fc00</baseAddress>
+			<baseAddress>0x34c0fc00</baseAddress>
 			<interrupt>
 				<name>i2c11</name>
 				<value>75</value>
@@ -135553,7 +135553,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c12</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0fd00</baseAddress>
+			<baseAddress>0x34c0fd00</baseAddress>
 			<interrupt>
 				<name>i2c12</name>
 				<value>76</value>
@@ -135563,7 +135563,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c">
 			<name>i2c13</name>
 			<description>i2c interface </description>
-			<baseAddress>0x74c0fe00</baseAddress>
+			<baseAddress>0x34c0fe00</baseAddress>
 			<interrupt>
 				<name>i2c13</name>
 				<value>77</value>
@@ -135575,7 +135575,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>i2cbuff</description>
 			<groupName>i2cbuff</groupName>
-			<baseAddress>0x74c0f1c0</baseAddress>
+			<baseAddress>0x34c0f1c0</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -135611,79 +135611,79 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff1</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0f2c0</baseAddress>
+			<baseAddress>0x34c0f2c0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff2</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0f3c0</baseAddress>
+			<baseAddress>0x34c0f3c0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff3</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0f4c0</baseAddress>
+			<baseAddress>0x34c0f4c0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff4</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0f5c0</baseAddress>
+			<baseAddress>0x34c0f5c0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff5</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0f6c0</baseAddress>
+			<baseAddress>0x34c0f6c0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff6</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0f7c0</baseAddress>
+			<baseAddress>0x34c0f7c0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff7</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0f8c0</baseAddress>
+			<baseAddress>0x34c0f8c0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff8</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0f9c0</baseAddress>
+			<baseAddress>0x34c0f9c0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff9</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0fac0</baseAddress>
+			<baseAddress>0x34c0fac0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff10</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0fbc0</baseAddress>
+			<baseAddress>0x34c0fbc0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff11</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0fcc0</baseAddress>
+			<baseAddress>0x34c0fcc0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff12</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0fdc0</baseAddress>
+			<baseAddress>0x34c0fdc0</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2cbuff">
 			<name>i2cbuff13</name>
 			<description>i2cbuff interface </description>
-			<baseAddress>0x74c0fec0</baseAddress>
+			<baseAddress>0x34c0fec0</baseAddress>
 		</peripheral>
 
 		<peripheral>
@@ -135691,7 +135691,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>wdt</description>
 			<groupName>wdt</groupName>
-			<baseAddress>0x74c03000</baseAddress>
+			<baseAddress>0x34c03000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -138297,7 +138297,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="wdt">
 			<name>wdt1</name>
 			<description>wdt interface </description>
-			<baseAddress>0x74c03080</baseAddress>
+			<baseAddress>0x34c03080</baseAddress>
 			<interrupt>
 				<name>wdt1</name>
 				<value>113</value>
@@ -138307,7 +138307,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="wdt">
 			<name>wdt2</name>
 			<description>wdt interface </description>
-			<baseAddress>0x74c03100</baseAddress>
+			<baseAddress>0x34c03100</baseAddress>
 			<interrupt>
 				<name>wdt2</name>
 				<value>114</value>
@@ -138317,7 +138317,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="wdt">
 			<name>wdt3</name>
 			<description>wdt interface </description>
-			<baseAddress>0x74c03180</baseAddress>
+			<baseAddress>0x34c03180</baseAddress>
 			<interrupt>
 				<name>wdt3</name>
 				<value>115</value>
@@ -138327,7 +138327,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="wdt">
 			<name>wdt4</name>
 			<description>wdt interface </description>
-			<baseAddress>0x74c03200</baseAddress>
+			<baseAddress>0x34c03200</baseAddress>
 			<interrupt>
 				<name>wdt4</name>
 				<value>116</value>
@@ -138337,7 +138337,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="wdt">
 			<name>wdt5</name>
 			<description>wdt interface </description>
-			<baseAddress>0x74c03280</baseAddress>
+			<baseAddress>0x34c03280</baseAddress>
 			<interrupt>
 				<name>wdt5</name>
 				<value>117</value>
@@ -138347,7 +138347,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="wdt">
 			<name>wdt6</name>
 			<description>wdt interface </description>
-			<baseAddress>0x74c03300</baseAddress>
+			<baseAddress>0x34c03300</baseAddress>
 			<interrupt>
 				<name>wdt6</name>
 				<value>118</value>
@@ -138357,7 +138357,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="wdt">
 			<name>wdt7</name>
 			<description>wdt interface </description>
-			<baseAddress>0x74c03380</baseAddress>
+			<baseAddress>0x34c03380</baseAddress>
 			<interrupt>
 				<name>wdt7</name>
 				<value>119</value>
@@ -138369,7 +138369,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>timer</description>
 			<groupName>timer</groupName>
-			<baseAddress>0x74c3a000</baseAddress>
+			<baseAddress>0x34c3a000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -138606,7 +138606,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="timer">
 			<name>timer1</name>
 			<description>timer interface </description>
-			<baseAddress>0x74c3a040</baseAddress>
+			<baseAddress>0x34c3a040</baseAddress>
 			<interrupt>
 				<name>timer1</name>
 				<value>93</value>
@@ -138616,7 +138616,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="timer">
 			<name>timer2</name>
 			<description>timer interface </description>
-			<baseAddress>0x74c3a080</baseAddress>
+			<baseAddress>0x34c3a080</baseAddress>
 			<interrupt>
 				<name>timer2</name>
 				<value>94</value>
@@ -138626,7 +138626,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="timer">
 			<name>timer3</name>
 			<description>timer interface </description>
-			<baseAddress>0x74c3a0c0</baseAddress>
+			<baseAddress>0x34c3a0c0</baseAddress>
 			<interrupt>
 				<name>timer3</name>
 				<value>95</value>
@@ -138636,7 +138636,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="timer">
 			<name>timer4</name>
 			<description>timer interface </description>
-			<baseAddress>0x74c3a100</baseAddress>
+			<baseAddress>0x34c3a100</baseAddress>
 			<interrupt>
 				<name>timer4</name>
 				<value>131</value>
@@ -138646,7 +138646,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="timer">
 			<name>timer5</name>
 			<description>timer interface </description>
-			<baseAddress>0x74c3a140</baseAddress>
+			<baseAddress>0x34c3a140</baseAddress>
 			<interrupt>
 				<name>timer5</name>
 				<value>132</value>
@@ -138656,7 +138656,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="timer">
 			<name>timer6</name>
 			<description>timer interface </description>
-			<baseAddress>0x74c3a180</baseAddress>
+			<baseAddress>0x34c3a180</baseAddress>
 			<interrupt>
 				<name>timer6</name>
 				<value>133</value>
@@ -138666,7 +138666,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="timer">
 			<name>timer7</name>
 			<description>timer interface </description>
-			<baseAddress>0x74c3a1c0</baseAddress>
+			<baseAddress>0x34c3a1c0</baseAddress>
 			<interrupt>
 				<name>timer7</name>
 				<value>134</value>
@@ -138678,7 +138678,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>sprot</description>
 			<groupName>sprot</groupName>
-			<baseAddress>0x74000800</baseAddress>
+			<baseAddress>0x34000800</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -139678,13 +139678,13 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="sprot">
 			<name>sprot1</name>
 			<description>sprot interface </description>
-			<baseAddress>0x74010800</baseAddress>
+			<baseAddress>0x34010800</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="sprot">
 			<name>sprot2</name>
 			<description>sprot interface </description>
-			<baseAddress>0x74020800</baseAddress>
+			<baseAddress>0x34020800</baseAddress>
 		</peripheral>
 
 		<peripheral>
@@ -139692,7 +139692,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>spif</description>
 			<groupName>spif</groupName>
-			<baseAddress>0x74000400</baseAddress>
+			<baseAddress>0x34000400</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -141600,7 +141600,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>spipf</description>
 			<groupName>spipf</groupName>
-			<baseAddress>0x74c15000</baseAddress>
+			<baseAddress>0x34c15000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -146048,13 +146048,13 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="spipf">
 			<name>spipf1</name>
 			<description>spipf interface </description>
-			<baseAddress>0x74c16000</baseAddress>
+			<baseAddress>0x34c16000</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="spipf">
 			<name>spipf2</name>
 			<description>spipf interface </description>
-			<baseAddress>0x74c17000</baseAddress>
+			<baseAddress>0x34c17000</baseAddress>
 		</peripheral>
 
 		<peripheral>
@@ -146062,7 +146062,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>adc</description>
 			<groupName>adc</groupName>
-			<baseAddress>0x74c00000</baseAddress>
+			<baseAddress>0x34c00000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -149991,7 +149991,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="usb20">
 			<name>usb201</name>
 			<description>usb20 interface </description>
-			<baseAddress>0x74122000</baseAddress>
+			<baseAddress>0x34122000</baseAddress>
 			<interrupt>
 				<name>usb201</name>
 				<value>157</value>
@@ -150003,7 +150003,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>uhci</description>
 			<groupName>uhci</groupName>
-			<baseAddress>0x74110000</baseAddress>
+			<baseAddress>0x34110000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -150936,7 +150936,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>ehci</description>
 			<groupName>ehci</groupName>
-			<baseAddress>0x74121000</baseAddress>
+			<baseAddress>0x34121000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -151964,7 +151964,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="ehci">
 			<name>ehci1</name>
 			<description>ehci interface </description>
-			<baseAddress>0x74123000</baseAddress>
+			<baseAddress>0x34123000</baseAddress>
 			<interrupt>
 				<name>ehci1</name>
 				<value>157</value>
@@ -151976,7 +151976,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>pric_io</description>
 			<groupName>pric_io</groupName>
-			<baseAddress>0x74100000</baseAddress>
+			<baseAddress>0x34100000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -175658,7 +175658,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>ipc</description>
 			<groupName>ipc</groupName>
-			<baseAddress>0x74c39000</baseAddress>
+			<baseAddress>0x34c39000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -176345,7 +176345,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="ipc">
 			<name>ipc1</name>
 			<description>ipc interface </description>
-			<baseAddress>0x74c39100</baseAddress>
+			<baseAddress>0x34c39100</baseAddress>
 			<interrupt>
 				<name>ipc1</name>
 				<value>175</value>
@@ -176355,7 +176355,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="ipc">
 			<name>ipc2</name>
 			<description>ipc interface </description>
-			<baseAddress>0x74c39200</baseAddress>
+			<baseAddress>0x34c39200</baseAddress>
 			<interrupt>
 				<name>ipc2</name>
 				<value>176</value>
@@ -176365,7 +176365,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="ipc">
 			<name>ipc3</name>
 			<description>ipc interface </description>
-			<baseAddress>0x74c39300</baseAddress>
+			<baseAddress>0x34c39300</baseAddress>
 			<interrupt>
 				<name>ipc3</name>
 				<value>177</value>
@@ -176375,7 +176375,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="ipc">
 			<name>ipc4</name>
 			<description>ipc interface </description>
-			<baseAddress>0x74c39400</baseAddress>
+			<baseAddress>0x34c39400</baseAddress>
 			<interrupt>
 				<name>ipc4</name>
 				<value>178</value>
@@ -176385,7 +176385,7 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="ipc">
 			<name>ipc5</name>
 			<description>ipc interface </description>
-			<baseAddress>0x74c39500</baseAddress>
+			<baseAddress>0x34c39500</baseAddress>
 			<interrupt>
 				<name>ipc5</name>
 				<value>179</value>
@@ -176397,7 +176397,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>jtag</description>
 			<groupName>jtag</groupName>
-			<baseAddress>0x74c01000</baseAddress>
+			<baseAddress>0x34c01000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -177338,7 +177338,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>otp_reg</description>
 			<groupName>otp_reg</groupName>
-			<baseAddress>0x74c07000</baseAddress>
+			<baseAddress>0x34c07000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -180433,7 +180433,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>io_ahb_matrix</description>
 			<groupName>io_ahb_matrix</groupName>
-			<baseAddress>0x740b0000</baseAddress>
+			<baseAddress>0x340b0000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -184266,7 +184266,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>rtc</description>
 			<groupName>rtc</groupName>
-			<baseAddress>0x74c34000</baseAddress>
+			<baseAddress>0x34c34000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -184739,7 +184739,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>vic</description>
 			<groupName>vic</groupName>
-			<baseAddress>0x74130000</baseAddress>
+			<baseAddress>0x34130000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -186077,7 +186077,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>at</description>
 			<groupName>at</groupName>
-			<baseAddress>0x74c35000</baseAddress>
+			<baseAddress>0x34c35000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -187492,7 +187492,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>gsram</description>
 			<groupName>gsram</groupName>
-			<baseAddress>0x74b80000</baseAddress>
+			<baseAddress>0x34b80000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -188871,7 +188871,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>i2c_filter</description>
 			<groupName>i2c_filter</groupName>
-			<baseAddress>0x74c14000</baseAddress>
+			<baseAddress>0x34c14000</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -188961,7 +188961,7 @@ permissions and limitations under the License.
 			<version>1.0</version>
 			<description>i2c_filter_thr</description>
 			<groupName>i2c_filter_thr</groupName>
-			<baseAddress>0x74c14200</baseAddress>
+			<baseAddress>0x34c14200</baseAddress>
 			<access>read-write</access>
 
 			<addressBlock>
@@ -189445,19 +189445,19 @@ permissions and limitations under the License.
 		<peripheral derivedFrom="i2c_filter_thr">
 			<name>i2c_filter_thr1</name>
 			<description>i2c_filter_thr interface </description>
-			<baseAddress>0x74c14300</baseAddress>
+			<baseAddress>0x34c14300</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2c_filter_thr">
 			<name>i2c_filter_thr2</name>
 			<description>i2c_filter_thr interface </description>
-			<baseAddress>0x74c14400</baseAddress>
+			<baseAddress>0x34c14400</baseAddress>
 		</peripheral>
 
 		<peripheral derivedFrom="i2c_filter_thr">
 			<name>i2c_filter_thr3</name>
 			<description>i2c_filter_thr interface </description>
-			<baseAddress>0x74c14500</baseAddress>
+			<baseAddress>0x34c14500</baseAddress>
 		</peripheral>
 	</peripherals>
 </device>
